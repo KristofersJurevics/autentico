@@ -1200,10 +1200,9 @@ For a complete working example using Playwright, see the [test fixture guide](ht
 
 **Interactive Swagger UI:**
 
-```bash
-make docs
-# Opens at http://localhost:8888/swagger/index.html
-```
+Initialize and start Autentico as described in [Getting Started](#getting-started).
+Then open [http://localhost:9999/swagger/index.html](http://localhost:9999/swagger/index.html).
+If your instance uses another host or port, use its configured base URL with `/swagger/index.html`.
 
 **Static HTML reference:**
 
